@@ -138,9 +138,9 @@ module LogStash::PluginMixins::HttpClient
 
       # If you'd like to use an HTTP proxy . This supports multiple configuration syntaxes:
       #
-      # 1. Proxy host in form: `http://proxy.org:1234`
-      # 2. Proxy host in form: `{host => "proxy.org", port => 80, scheme => 'http', user => 'username@host', password => 'password'}`
-      # 3. Proxy host in form: `{url =>  'http://proxy.org:1234', user => 'username@host', password => 'password'}`
+      # 1. Proxy host in form: `'http://proxy.org:1234'`
+      # 2. Proxy host in form: `{host => "proxy.org" port => 80 scheme => 'http' user => 'username@host' password => 'password'}`
+      # 3. Proxy host in form: `{url =>  'http://proxy.org:1234' user => 'username@host' password => 'password'}`
       base.config :proxy
 
       # Username to use for HTTP auth.

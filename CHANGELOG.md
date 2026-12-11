@@ -1,3 +1,6 @@
+## 7.5.1
+  - [DOC] Fix the `proxy` hash examples to use valid Logstash config syntax [#47](https://github.com/logstash-plugins/logstash-mixin-http_client/issues/47)
+
 ## 7.5.0
   - Adds new mixin configuration option `with_obsolete` to mark `ssl` options as obsolete
 
